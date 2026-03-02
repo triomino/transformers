@@ -171,6 +171,8 @@ CONFIG_MAPPING_NAMES = OrderedDict[str, str](
         ("glm", "GlmConfig"),
         ("glm4", "Glm4Config"),
         ("glm4_moe", "Glm4MoeConfig"),
+        ("glm4_moe_lite", "Glm4MoeLiteConfig"),
+        ("glm_moe_dsa", "GlmMoeDsaConfig"),
         ("glm4v", "Glm4vConfig"),
         ("glm4v_moe", "Glm4vMoeConfig"),
         ("glm4v_moe_text", "Glm4vMoeTextConfig"),

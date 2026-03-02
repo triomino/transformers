@@ -140,6 +140,8 @@ if TYPE_CHECKING:
     from .git import *
     from .glm import *
     from .glm4 import *
+    from .glm4_moe_lite import *
+    from .glm_moe_dsa import *
     from .glpn import *
     from .got_ocr2 import *
     from .gpt2 import *
